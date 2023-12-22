@@ -23,7 +23,7 @@ Depuis ce dashboard, l'utilisateur peut accéder aux groupes auxquels il apparti
 
 ![image](https://github.com/Bigdil25007/Remindr/assets/63930275/37d60691-9260-420e-9bc3-755cb4094262)
 
-C'est sur cette page que l'utilisateur pourra voir ses informations comme les rappels (dépassés ou non) et la liste de membres. Il peut aussi rajouter depuis cette page des rappels, des membres, compléter des rappels et les modifier ou supprimer. Tout ces actions sont faites sur cette route sauf la modification et création d'un rappel qui envoie sur ce formulaire : 
+C'est sur cette page que l'utilisateur pourra voir ses informations comme les rappels (dépassés ou non) triés dans leur ordre de priorité et la liste de membres. Il peut aussi rajouter depuis cette page des rappels, des membres, compléter des rappels et les modifier ou supprimer. Tout ces actions sont faites sur cette route sauf la modification et création d'un rappel qui envoie sur ce formulaire : 
 
 ![image](https://github.com/Bigdil25007/Remindr/assets/63930275/d57081eb-4f72-42d7-a306-8113d405cf4b)
 
