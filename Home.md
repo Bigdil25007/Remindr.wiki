@@ -24,6 +24,7 @@ Depuis ce dashboard, l'utilisateur peut accéder aux groupes auxquels il apparti
 ![image](https://github.com/Bigdil25007/Remindr/assets/63930275/37d60691-9260-420e-9bc3-755cb4094262)
 
 C'est sur cette page que l'utilisateur pourra voir ses informations comme les rappels (dépassés ou non) triés dans leur ordre de priorité et la liste de membres. Il peut aussi rajouter depuis cette page des rappels, des membres, compléter des rappels et les modifier ou supprimer. Tout ces actions sont faites sur cette route sauf la modification et création d'un rappel qui envoie sur ce formulaire : 
+(Attention : vérifier que votre navigateur est mis à jour sinon vous ne pourrez pas choisir l'heure d'échéance en plus de la date)
 
 ![image](https://github.com/Bigdil25007/Remindr/assets/63930275/d57081eb-4f72-42d7-a306-8113d405cf4b)
 
@@ -32,7 +33,7 @@ Pour permettre d'appliquer des effets aux descriptions nous avons utilisé l'éd
 
 ## Gestion d'erreurs
 
-Nous avons aussi ajouter un système de message d'erreurs pour éviter que l'utilisateur soit perdu s'il remplit mal une information :
+Nous avons aussi ajouté un système de message d'erreurs pour éviter que l'utilisateur soit perdu s'il remplit mal une information :
 
 ![image](https://github.com/Bigdil25007/Remindr/assets/63930275/0a4c5229-b301-4616-ab73-c3527f2b8eb3)
 
