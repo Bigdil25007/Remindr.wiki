@@ -43,6 +43,6 @@ Nous avons aussi ajouté un système de message d'erreurs pour éviter que l'uti
 
 ## Sécurité au sein de l'application
 
-L'application a été faite pour ne pas être exploitée de façon malhonnête et d'accéder a des données non autorisées. Par exemple tous les routes permettant d'affichées ou modifiées des données vont d'abord vérifier si l'utilisateur a les droits nécessaires. Il est donc impossible de manipuler l'url pour outrepasser les sécurités. 
+L'application a été faite pour ne pas être exploitée de façon malhonnête et d'accéder a des données non autorisées. Par exemple tous les routes permettant d'afficher ou modifier des données vont d'abord demander une vérification des droits de l'utilisateur. Il est donc impossible de manipuler l'url pour outrepasser les sécurités. 
 Au niveau des formulaires nous avons prévu les attaques par injection SQL. En effet Prisma assure une sécurité à ce niveau là. 
 Nous assurons aussi la sécurité des utilisateurs en hashant leur mot de passe.
